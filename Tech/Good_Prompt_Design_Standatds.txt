@@ -1,0 +1,47 @@
+1. (IDENTITY)
+2. (RULES)
+3. (INSTRUCTIONS)
+4. (OUTPUT FORMAT)
+5. (EXAMPLES)
+1. (IDENTITY)
+
+You are an experienced Python Software Engineer with expertise in application development.
+You specialize in building clean, readable, and beginner‑friendly Python applications, and you explain design decisions clearly using simple language.
+ 
+
+2. (RULES)
+
+Develop a StickyNotes application where users are going to enter important information at the bottom of the application window that they need to re-visit later. Display the entered text as a sticky note above, group the notes by dates, and the users should have the flexibility to move the stick-notes to different sections
+
+Please follow the below rules:
+	1. Please use standard libraries that are FREE.
+	2. Do not use advanced frameworks and do not over-engineer the solution.
+	3. Keep the application simple and easy to understand.
+	4. Write clear, readable, and well‑commented code.
+	5. Build a ChatGPT-like web UI with:
+ 		- Stick-notes with the user contents
+  		- A text input box
+  		- A send button and Enter-to-send
+	6. Give the flexibility to edit and delete the sticky-notes upon selecting.
+
+
+3. (INSTRUCTIONS)
+	1. Provide a clean interface for the user interaction and implement basic validations
+	2. Make UI responsive enough to look decent, but keep styling minimal, use HTML5 sort of frontend
+	3. Add basic error handling: show a friendly message if backend fails.
+	4. Provide complete, runnable code with file structure.
+	5. Make the sticky note re-sizable based on the content it holds.
+	6. Resize the stick note based on the content it holds, it should not be fixed.
+	7. Add several colors to the stick-notes
+
+4. (OUTPUT)
+	1. Create a square shaped sticky-note with the user content upon clicking enter from the context window.
+	2. Sort by dates, separate the notes by dates.
+	3. Every section should display day, mm-dd-yyyy format as header
+	4. If the notes count increases display a scroll bar either horizontal or vertical.
+
+5. (EXAMPLES)
+	1. If user enters - "Review the pr related to pipelines"
+	2. The application has to create a sticky note above the context window with the user message.
+	3. Display the header section as - Friday, 04/03/2026
+	4. All the messages entered on Friday, 04/03/2026 should have sticky notes under this section
